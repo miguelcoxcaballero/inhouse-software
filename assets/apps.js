@@ -309,6 +309,61 @@ window.INHOUSE_APPS = [
   }
  },
  {
+  "id": "timer",
+  "pre": "inhouse",
+  "name": "timer",
+  "full": "Inhouse Timer",
+  "repo": "inhouse-timer",
+  "apk": true,
+  "platforms": [
+   "Android"
+  ],
+  "bg": "#fff2f0",
+  "fg": "#4a1712",
+  "icon": {
+   "img": "assets/inhouse-timer.png"
+  },
+  "url": "",
+  "tag": "Mitad y mitad",
+  "lead": "Un crono que te pide estudiar lo mismo que el resto.",
+  "desc": [
+   "El tiempo fuera suma en rojo, en el sentido de las agujas. Al estudiar, el crono baja en sentido contrario hasta volver a cero, y si sigues, se vuelve azul: ya vas por delante.",
+   "El saldo es el del día y vuelve a cero a medianoche. Cada día queda en el calendario; al tocar uno ves lo que hiciste. Puedes encender el crono o apuntar tiempo a mano.",
+   "Sigue contando con la pantalla apagada, con una notificación en el color del saldo y un widget en directo que puedes redimensionar."
+  ],
+  "orientation": "portrait",
+  "shots": [
+   [
+    "01.webp",
+    "Lo que te falta hoy"
+   ],
+   [
+    "02.webp",
+    "Estudiando"
+   ],
+   [
+    "03.webp",
+    "El calendario"
+   ],
+   [
+    "04.webp",
+    "Lo que hiciste un día"
+   ],
+   [
+    "05.webp",
+    "Añadir tiempo a mano"
+   ],
+   [
+    "06.webp",
+    "Menú"
+   ]
+  ],
+  "facts": {
+   "Necesita": "Android 8 o posterior",
+   "Idioma": "Español"
+  }
+ },
+ {
   "id": "sakai",
   "pre": "",
   "name": "Nueva interfaz para Sakai",
