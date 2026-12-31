@@ -221,20 +221,36 @@ window.INHOUSE_APPS = [
   "icon": {
    "img": "assets/inhouse-photos.png"
   },
-  "url": "https://fotos.miguelcoxcaballero.com/descargas/",
+  "url": "https://inhouse.miguelcoxcaballero.com/fotos/",
   "tag": "Tu nube de fotos",
-  "lead": "Tus fotos en tu ordenador, no en la nube de otro.",
+  "lead": "Tus fotos, en casa.",
   "desc": [
-   "Instalas el servidor en un ordenador con Windows y ahí se guardan tus fotos y vídeos. Desde el móvil o desde el navegador las ves y haces copia de las nuevas.",
-   "Para conectar el móvil escaneas un código QR que muestra el ordenador y compruebas que el número de seis cifras coincide. Si ya tenías una biblioteca, se conecta sin mover las fotos de sitio.",
-   "El ordenador tiene que estar encendido para verlas desde fuera de casa."
+   "Elige un disco o una carpeta en tu PC. Inhouse Photos prepara tu biblioteca y te muestra cuánto espacio queda y cuándo tienes una segunda copia.",
+   "Abre Conectar móvil en el gestor de Windows y comprueba el código de seis cifras al escanear el QR. Elige los álbumes que quieres copiar. Para acceder desde fuera de casa, necesitas un servidor con HTTPS y el ordenador encendido.",
+   "Puedes traer tu biblioteca completa desde Google Takeout. Si prefieres elegir algunas fotos, configura el selector de Google de solo lectura. Los originales se quedan en tu cuenta.",
+   "Si ya usabas Inhouse Photos, actualiza desde Ajustes y conserva la ubicación de tu biblioteca."
   ],
-  "orientation": "portrait",
-  "shots": [],
+  "orientation": "landscape",
+  "shots": [
+   [
+    "inicio.png",
+    "Tu biblioteca y el estado de las copias"
+   ],
+   [
+    "instalacion.png",
+    "Elige dónde guardar tus fotos"
+   ],
+   [
+    "importar.png",
+    "Importa desde Google Fotos"
+   ]
+  ],
   "facts": {
-   "Necesita": "Un PC con Windows 10 u 11"
+   "Ordenador": "Windows 10 u 11",
+   "Móvil": "Android 8 o posterior, ARM64",
+   "Importación": "Takeout y selector de Google"
   },
-  "openLabel": "Página de descargas"
+  "openLabel": "Descargar para Windows"
  },
  {
   "id": "learn",

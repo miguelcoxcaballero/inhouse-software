@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffcf7">
+  <meta name="description" content="Guarda tus fotos y vídeos en tu propio ordenador. Descarga Inhouse Photos para Windows y Android y conecta tus dispositivos.">
+  <title>Inhouse Photos — Tus fotos, en casa</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./recuerdos.webp" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./downloads.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir al contenido</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="pc" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M9 21h6m-3-4v4"/></symbol>
+    <symbol id="qr" viewBox="0 0 24 24"><path d="M3 9V3h6v6zM15 9V3h6v6zM3 21v-6h6v6zM14 14h3v3h4v4m-7 0h2m5-8v.1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="1.4"/><path d="m4 18 5-5 2 2 4-5 6 7"/></symbol>
+    <symbol id="android" viewBox="0 0 24 24"><path d="M2 17a10 10 0 0 1 20 0H2ZM7 8 5 5m12 3 2-3M8 13h.1m7.9 0h.1"/></symbol>
+    <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="shell masthead-row">
+      <a class="brand" href="./" aria-label="Inhouse Photos, inicio"><img src="./mark.svg" alt="" width="42" height="42"><svg class="word" aria-hidden="true" viewBox="-1 0 160 40" fill="currentColor"><path d="M5.7 32L5.7 32Q4.9 32 4.4 31.4Q3.8 30.9 3.8 30.1L3.8 30.1L3.8 13.2Q3.8 12.3 4.4 11.7Q4.9 11.2 5.7 11.2L5.7 11.2Q6.6 11.2 7.1 11.7Q7.7 12.3 7.7 13.2L7.7 13.2L7.7 30.1Q7.7 30.9 7.1 31.4Q6.6 32 5.7 32ZM5.7 7.8L5.7 7.8Q4.7 7.8 4.0 7.1Q3.2 6.4 3.2 5.3L3.2 5.3Q3.2 4.3 4.0 3.6Q4.7 2.8 5.7 2.8L5.7 2.8Q6.8 2.8 7.5 3.6Q8.2 4.3 8.2 5.3L8.2 5.3Q8.2 6.4 7.5 7.1Q6.8 7.8 5.7 7.8ZM32.5 32.0L32.5 32.0Q31.6 32.0 31.1 31.5Q30.5 30.9 30.5 30.1L30.5 30.1L30.5 20.8Q30.5 18.6 29.7 17.2Q28.9 15.9 27.6 15.2Q26.2 14.5 24.5 14.5L24.5 14.5Q22.9 14.5 21.6 15.2Q20.3 15.8 19.5 16.9Q18.8 18.0 18.8 19.4L18.8 19.4L16.4 19.4Q16.4 17.0 17.5 15.1Q18.7 13.2 20.7 12.1Q22.7 11.0 25.2 11.0L25.2 11.0Q27.9 11.0 29.9 12.1Q32.0 13.3 33.2 15.4Q34.4 17.6 34.4 20.8L34.4 20.8L34.4 30.1Q34.4 30.9 33.8 31.5Q33.3 32.0 32.5 32.0ZM16.8 32.0L16.8 32.0Q16.0 32.0 15.4 31.5Q14.9 30.9 14.9 30.1L14.9 30.1L14.9 13.2Q14.9 12.3 15.4 11.7Q16.0 11.2 16.8 11.2L16.8 11.2Q17.7 11.2 18.2 11.7Q18.8 12.3 18.8 13.2L18.8 13.2L18.8 30.1Q18.8 30.9 18.2 31.5Q17.7 32.0 16.8 32.0ZM42.7 24.4L42.7 24.4Q41.9 24.4 41.4 23.9Q40.8 23.3 40.8 22.5L40.8 22.5L40.8 4.3Q40.8 3.4 41.4 2.9Q41.9 2.3 42.7 2.3L42.7 2.3Q43.6 2.3 44.2 2.9Q44.7 3.4 44.7 4.3L44.7 4.3L44.7 22.5Q44.7 23.3 44.2 23.9Q43.6 24.4 42.7 24.4ZM58.4 32.0L58.4 32.0Q57.5 32.0 57.0 31.5Q56.4 30.9 56.4 30.1L56.4 30.1L56.4 20.8Q56.4 18.6 55.6 17.2Q54.8 15.9 53.5 15.2Q52.1 14.5 50.4 14.5L50.4 14.5Q48.8 14.5 47.5 15.2Q46.2 15.8 45.4 16.9Q44.7 18.0 44.7 19.4L44.7 19.4L42.3 19.4Q42.3 17.0 43.5 15.1Q44.6 13.2 46.6 12.1Q48.6 11.0 51.1 11.0L51.1 11.0Q53.8 11.0 55.8 12.1Q57.9 13.3 59.1 15.4Q60.3 17.6 60.3 20.8L60.3 20.8L60.3 30.1Q60.3 30.9 59.8 31.5Q59.2 32.0 58.4 32.0ZM42.7 32.0L42.7 32.0Q41.9 32.0 41.4 31.5Q40.8 30.9 40.8 30.1L40.8 30.1L40.8 13.2Q40.8 12.3 41.4 11.7Q41.9 11.2 42.7 11.2L42.7 11.2Q43.6 11.2 44.2 11.7Q44.7 12.3 44.7 13.2L44.7 13.2L44.7 30.1Q44.7 30.9 44.2 31.5Q43.6 32.0 42.7 32.0ZM76.2 32.2L76.2 32.2Q73.1 32.2 70.8 30.8Q68.4 29.5 67.1 27.1Q65.7 24.7 65.7 21.6L65.7 21.6Q65.7 18.5 67.1 16.1Q68.4 13.8 70.8 12.4Q73.1 11.1 76.2 11.1L76.2 11.1Q79.2 11.1 81.6 12.4Q83.9 13.8 85.3 16.1Q86.6 18.5 86.6 21.6L86.6 21.6Q86.6 24.7 85.3 27.1Q84.0 29.5 81.6 30.8Q79.3 32.2 76.2 32.2ZM76.2 28.7L76.2 28.7Q78.2 28.7 79.7 27.8Q81.2 26.9 82.1 25.3Q82.9 23.7 82.9 21.6L82.9 21.6Q82.9 19.5 82.1 17.9Q81.2 16.3 79.7 15.4Q78.2 14.5 76.2 14.5L76.2 14.5Q74.2 14.5 72.7 15.4Q71.2 16.3 70.3 17.9Q69.4 19.5 69.4 21.6L69.4 21.6Q69.4 23.7 70.3 25.3Q71.2 26.9 72.7 27.8Q74.2 28.7 76.2 28.7ZM101.2 32.2L101.2 32.2Q98.5 32.2 96.5 31.1Q94.4 29.9 93.2 27.8Q92.0 25.6 92.0 22.5L92.0 22.5L92.0 13.1Q92.0 12.3 92.5 11.7Q93.1 11.2 93.9 11.2L93.9 11.2Q94.8 11.2 95.3 11.7Q95.9 12.3 95.9 13.1L95.9 13.1L95.9 22.5Q95.9 24.6 96.7 26.0Q97.5 27.4 98.8 28.0Q100.2 28.7 101.9 28.7L101.9 28.7Q103.5 28.7 104.8 28.0Q106.1 27.4 106.9 26.3Q107.6 25.2 107.6 23.8L107.6 23.8L110.0 23.8Q110.0 26.2 108.9 28.1Q107.7 30.0 105.7 31.1Q103.7 32.2 101.2 32.2ZM109.6 32L109.6 32Q108.7 32 108.2 31.4Q107.6 30.9 107.6 30.1L107.6 30.1L107.6 13.1Q107.6 12.2 108.2 11.7Q108.7 11.2 109.6 11.2L109.6 11.2Q110.4 11.2 111.0 11.7Q111.5 12.2 111.5 13.1L111.5 13.1L111.5 30.1Q111.5 30.9 111.0 31.4Q110.4 32 109.6 32ZM125.9 32.2L125.9 32.2Q123.2 32.2 121.0 31.3Q118.7 30.5 117.5 29.3L117.5 29.3Q116.9 28.7 117.0 27.9Q117.1 27.1 117.7 26.6L117.7 26.6Q118.5 26.0 119.2 26.1Q120.0 26.2 120.5 26.8L120.5 26.8Q121.1 27.5 122.6 28.1Q124.0 28.7 125.7 28.7L125.7 28.7Q127.9 28.7 129.1 28.0Q130.3 27.3 130.3 26.1L130.3 26.1Q130.3 25.0 129.2 24.2Q128.1 23.3 125.1 22.8L125.1 22.8Q121.3 22.0 119.6 20.5Q117.8 19.0 117.8 16.8L117.8 16.8Q117.8 14.9 119.0 13.6Q120.1 12.3 121.9 11.7Q123.7 11.1 125.6 11.1L125.6 11.1Q128.1 11.1 130.1 11.9Q132.0 12.7 133.2 14.1L133.2 14.1Q133.7 14.7 133.6 15.3Q133.6 16.0 133 16.5L133 16.5Q132.4 16.9 131.6 16.7Q130.7 16.6 130.1 16.0L130.1 16.0Q129.2 15.1 128.1 14.8Q127.0 14.4 125.6 14.4L125.6 14.4Q123.9 14.4 122.7 15.0Q121.6 15.6 121.6 16.7L121.6 16.7Q121.6 17.4 121.9 17.9Q122.3 18.5 123.3 18.9Q124.4 19.3 126.5 19.8L126.5 19.8Q129.3 20.3 131.0 21.2Q132.6 22.1 133.3 23.2Q134.1 24.4 134.1 25.9L134.1 25.9Q134.1 27.7 133.1 29.1Q132.2 30.5 130.4 31.3Q128.6 32.2 125.9 32.2ZM148.7 32.2L148.7 32.2Q145.6 32.2 143.1 30.8Q140.7 29.5 139.3 27.1Q137.9 24.7 137.9 21.6L137.9 21.6Q137.9 18.5 139.2 16.1Q140.5 13.8 142.8 12.4Q145.2 11.1 148.2 11.1L148.2 11.1Q151.1 11.1 153.3 12.4Q155.4 13.7 156.5 16.0Q157.6 18.3 157.6 21.3L157.6 21.3Q157.6 22.0 157.1 22.5Q156.6 23.0 155.9 23.0L155.9 23.0L140.6 23.0L140.6 19.9L155.8 19.9L154.2 21.0Q154.2 19.1 153.4 17.6Q152.7 16.1 151.4 15.2Q150.1 14.3 148.2 14.3L148.2 14.3Q146.0 14.3 144.5 15.3Q142.9 16.2 142.1 17.9Q141.3 19.5 141.3 21.6L141.3 21.6Q141.3 23.7 142.3 25.4Q143.2 27.0 144.9 27.9Q146.6 28.9 148.7 28.9L148.7 28.9Q149.9 28.9 151.1 28.4Q152.4 28.0 153.1 27.4L153.1 27.4Q153.7 27.0 154.4 27.0Q155.0 27.0 155.5 27.4L155.5 27.4Q156.2 28.0 156.2 28.7Q156.3 29.3 155.6 29.8L155.6 29.8Q154.3 30.9 152.4 31.5Q150.5 32.2 148.7 32.2Z"/></svg><span>photos</span></a>
+      <nav aria-label="Principal"><a href="#conectar">Cómo funciona</a><a href="#versiones">Descargas</a><a href="#ayuda">Ayuda</a></nav>
+      <a class="suite" href="https://inhouse.miguelcoxcaballero.com/">Inhouse Software <svg class="icon" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="intro shell" aria-labelledby="titulo">
+      <div class="intro-copy" id="descargar">
+        <h1 id="titulo">Tus fotos,<br><em>en casa.</em></h1>
+        <p class="lead">Disfruta de tus fotos y vídeos en el móvil y guarda una copia automática en tu propio ordenador.</p>
+        <div class="actions">
+          <a class="cta primary" data-download="windows" data-version="3.1.112" href="https://github.com/miguelcoxcaballero/Inhouse-Photos/releases/download/server-v3.1.112/Inhouse-Photos-Server-Full-Setup.exe" download><svg class="icon" viewBox="0 0 24 24"><use href="#windows"/></svg>Descargar para Windows</a>
+          <a class="cta secondary" data-download="android" data-version="3.1.111" href="https://github.com/miguelcoxcaballero/Inhouse-Photos/releases/download/v3.1.111-a/Inhouse-Photos.apk" download><svg class="icon" viewBox="0 0 24 24"><use href="#android"/></svg>Android</a>
+        </div>
+        <a href="#versiones" class="versions">Versiones, requisitos y otras opciones <svg class="icon" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
+      </div>
+      <figure class="scene" role="img" aria-label="Ejemplo de la galería de Inhouse Photos con recuerdos de verano y el aviso de copia completada en el PC">
+        <div class="art" aria-hidden="true">
+          <div class="print left"><div class="shot cove"></div></div>
+          <div class="print right"><div class="shot dog"></div></div>
+          <svg class="rays" viewBox="0 0 70 64"><path d="m9 27 5-19m10 28L50 9M36 51l24-5"/></svg>
+          <div class="phone">
+            <div class="bar">10:24 <b></b><svg viewBox="0 0 38 12"><path d="M2 9V8m3 1V6m3 3V4m3 5V2m4 2q5-4 10 0m-8 2q3-2 6 0m-3 2v.1"/><rect x="28" y="3" width="8" height="6" rx="1"/></svg></div>
+            <div class="app"><img src="./mark.svg" alt="">Inhouse Photos<svg class="icon" viewBox="0 0 24 24"><use href="#check"/></svg></div>
+            <strong>Hoy</strong>
+            <div class="grid"><span class="shot portrait"></span><span class="shot oranges"></span><span class="shot street"></span></div>
+            <strong>Ayer</strong>
+            <div class="grid alt"><span class="shot sunset"></span><span class="shot breakfast"></span><span class="shot bikes"></span><span class="shot hills"></span><span class="shot cove"></span></div>
+            <div class="tabs">
+              <span><svg class="icon" viewBox="0 0 24 24"><use href="#photo"/></svg>Fotos</span>
+              <span><svg class="icon" viewBox="0 0 24 24"><path d="M3 18V8h8l2 2h8v10H3zM5 4h6"/></svg>Álbumes</span>
+              <span><svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>Buscar</span>
+            </div>
+          </div>
+          <div class="saved"><svg class="icon" viewBox="0 0 24 24"><use href="#check"/></svg>Guardado en tu PC</div>
+        </div>
+      </figure>
+    </section>
+    <section class="guide" id="conectar">
+      <div class="shell">
+        <h2>Del móvil a tu ordenador</h2>
+        <ol class="steps">
+          <li><svg class="icon" viewBox="0 0 24 24"><use href="#pc"/></svg><h3>Elige una carpeta</h3><p>Instala Inhouse Photos en Windows y elige dónde guardar los originales. Si ya tienes una biblioteca, puedes conectarla sin mover nada.</p></li>
+          <li><svg class="icon" viewBox="0 0 24 24"><use href="#qr"/></svg><h3>Conecta tu móvil</h3><p>Con el servidor disponible por HTTPS, abre «Conectar móvil» en el PC. Escanea el QR con la app y confirma el mismo código en ambos dispositivos.</p></li>
+          <li><svg class="icon" viewBox="0 0 24 24"><use href="#photo"/></svg><h3>Activa la copia</h3><p>Selecciona los álbumes que quieres copiar. Cada foto nueva se guarda en el ordenador cuando está encendido y la app puede conectarse.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="shell chapter" id="versiones">
+      <div><h2>Descargas</h2><p>El instalador completo incluye el motor de fotos. Para actualizar, puedes usar el propio gestor de Windows.</p></div>
+      <div class="platforms">
+        <div><h3>Windows</h3><small data-download-version="windows">Windows 10 y 11 · Versión 3.1.112 · Instalación completa</small><a data-download-checksum="windows" href="https://github.com/miguelcoxcaballero/Inhouse-Photos/releases/download/server-v3.1.112/SHA256SUMS.txt">Verificar descarga SHA-256</a></div>
+        <div><h3>Android · Canal A</h3><small data-download-version="android">Android 8 o posterior · ARM64 · Versión 3.1.111</small><a data-download-checksum="android" href="https://github.com/miguelcoxcaballero/Inhouse-Photos/releases/download/v3.1.111-a/android-update.json">Verificar descarga SHA-256</a></div>
+        <div><h3>iPhone y iPad</h3><p>Abre tu servidor en Safari y elige «Añadir a pantalla de inicio». La versión web no hace copias en segundo plano.</p></div>
+        <a href="#descargar" class="back-link">Ir a los instaladores ↑</a>
+      </div>
+    </section>
+    <section class="shell chapter" id="ayuda">
+      <div><h2>Preguntas frecuentes</h2><a class="back-link" href="https://fotos.miguelcoxcaballero.com/descargas/servidor/">Comprobar la conexión USB <svg class="icon" viewBox="0 0 24 24"><use href="#arrow"/></svg></a></div>
+      <div class="answers">
+        <details><summary>¿Dónde se guardan mis fotos?</summary><p>En la carpeta de tu PC que elijas. Esta página no recibe ninguna foto. Para protegerte de una avería, guarda también una copia en otro disco físico.</p></details>
+        <details><summary>¿Qué permisos necesita Windows?</summary><p>El gestor se instala para tu usuario. El instalador aún no tiene firma de editor y Windows puede mostrar un aviso de SmartScreen. Verifica su SHA-256 con el enlace de descargas. Si faltan componentes como Docker Desktop o WSL, Windows puede pedir permisos de administrador y un reinicio.</p></details>
+        <details><summary>¿Cómo actualizo mi biblioteca?</summary><p>En el gestor actual, abre Ajustes y pulsa «Actualizar Inhouse Photos». Se conserva la carpeta, la base de datos y las cuentas. A partir de la versión 3.1.111, el gestor también te avisará con una ventana cuando haya una versión nueva.</p></details>
+        <details><summary>¿Qué versión de Android descargo?</summary><p>Esta página ofrece el canal A, con los cambios más recientes. Para usar la versión revisada del canal B, abre la <a href="../app.html?id=photos">ficha de la aplicación</a>. Puedes cambiar de canal en Ajustes → Actualizaciones. El cambio conserva tus fotos y mantiene la versión instalada si es más reciente.</p></details>
+        <details><summary>¿Puedo conservar la calidad original?</summary><p>Sí. Elige calidad original en los ajustes de copia. Si eliges ahorrar espacio, el cambio solo se aplica a las nuevas subidas.</p></details>
+        <details><summary>¿Qué pasa si apago el ordenador?</summary><p>Las fotos del móvil siguen en el móvil. Las copias y el acceso al servidor se reanudan cuando el equipo vuelve a estar disponible.</p></details>
+        <details><summary>¿Cómo paso mis fotos de Google Fotos?</summary><p>Para copiar toda la biblioteca, exporta Google Fotos en <a href="https://takeout.google.com/settings/takeout/custom/photos">Takeout</a>. En Windows, pulsa «Importar» y elige juntos todos los ZIP o la carpeta descomprimida. Conserva los JSON para recuperar fechas, lugares y álbumes.</p><p>También puedes conectar una cuenta de Google y seleccionar hasta 2.000 elementos por sesión. Necesitas configurar una vez un cliente de escritorio de Google. El selector es de solo lectura y omite las ubicaciones.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="shell colophon">
+    <a class="brand" href="./"><img src="./mark.svg" alt="" width="34" height="34">Inhouse Photos</a>
+    <nav aria-label="Pie"><a href="https://fotos.miguelcoxcaballero.com/descargas/">Web del servidor</a><a href="https://github.com/miguelcoxcaballero/Inhouse-Photos">Código fuente</a><a href="https://github.com/miguelcoxcaballero/Inhouse-Photos/releases">Versiones</a><a href="./privacidad/">Privacidad</a></nav>
+  </footer>
+</body>
+</html>
