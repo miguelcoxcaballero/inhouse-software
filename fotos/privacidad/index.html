@@ -30,10 +30,13 @@
         <section>
           <h2>Al usar Inhouse Photos</h2>
           <p>Tu servidor recibe las fotos y gestiona las cuentas. Quien administra la instalación controla su dirección y su configuración. El acceso remoto requiere que el servidor esté encendido y disponible por HTTPS.</p>
+          <p>Si activas Tailscale, los dispositivos autorizados en tu red privada podrán ver la pantalla de acceso. El nombre del equipo en el certificado HTTPS será público. Consulta la <a href="https://tailscale.com/privacy-policy">política de Tailscale</a>.</p>
         </section>
         <section>
           <h2>Al importar de Google Fotos</h2>
           <p>El gestor de Windows lee los ZIP y las carpetas de Takeout en tu ordenador. Conserva los originales y guarda los metadatos de los JSON asociados, que pueden incluir ubicaciones y nombres, junto con las fotos de tu biblioteca. Revisa esos datos antes de compartirlos.</p>
+          <p>Si eliges <b>Añadir a Drive</b>, Google guarda la exportación en tu Drive y ocupa espacio allí. Al pulsar <b>Crear e importar</b>, Fotos comprueba la carpeta Takeout de Drive para ordenadores hasta que recibe la copia, cancelas o pasan siete días.</p>
+          <p>La conexión directa opcional solicita permiso para leer todo tu Drive. Fotos solo consulta archivos de Takeout de tu propiedad. Descarga las partes de la copia en archivos temporales privados que se eliminan al cerrarlos. Fotos no modifica ni borra tus archivos en Google.</p>
           <p>Si eliges el selector de Google, el navegador pide permiso de lectura para tu selección. El gestor copia los archivos a tu biblioteca local y cierra la sesión del selector al terminar. El permiso de Google se usa en memoria durante la importación. Puedes revocar el acceso en <a href="https://myaccount.google.com/connections">tu cuenta de Google</a>.</p>
           <p>Windows cifra la configuración del cliente de escritorio y las credenciales locales que guarda para tu usuario. El gestor no recibe tu contraseña de Google.</p>
         </section>

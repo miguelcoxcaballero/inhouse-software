@@ -222,19 +222,17 @@ window.INHOUSE_APPS = [
    "img": "assets/inhouse-photos.png"
   },
   "url": "https://inhouse.miguelcoxcaballero.com/fotos/",
-  "tag": "Tu nube de fotos",
-  "lead": "Tus fotos, en casa.",
+  "tag": "Fotos y vídeos",
+  "lead": "Las fotos de tu móvil, en tu ordenador.",
   "desc": [
-   "Elige un disco o una carpeta en tu PC. Inhouse Photos prepara tu biblioteca y te muestra cuánto espacio queda y cuándo tienes una segunda copia.",
-   "Abre Conectar móvil en el gestor de Windows y comprueba el código de seis cifras al escanear el QR. Elige los álbumes que quieres copiar. Para acceder desde fuera de casa, necesitas un servidor con HTTPS y el ordenador encendido.",
-   "Puedes traer tu biblioteca completa desde Google Takeout. Si prefieres elegir algunas fotos, configura el selector de Google de solo lectura. Los originales se quedan en tu cuenta.",
-   "Si ya usabas Inhouse Photos, actualiza desde Ajustes y conserva la ubicación de tu biblioteca."
+   "Elige una carpeta en el PC y escanea el QR con el móvil. Tus nuevas fotos se guardarán ahí.",
+   "También puedes traer toda tu biblioteca de Google Fotos. Los originales se quedan en Google."
   ],
   "orientation": "landscape",
   "shots": [
    [
     "inicio.png",
-    "Tu biblioteca y el estado de las copias"
+    "Tus fotos en el PC"
    ],
    [
     "instalacion.png",
@@ -243,12 +241,16 @@ window.INHOUSE_APPS = [
    [
     "importar.png",
     "Importa desde Google Fotos"
+   ],
+   [
+    "takeout.png",
+    "Trae toda tu biblioteca desde Drive"
    ]
   ],
   "facts": {
    "Ordenador": "Windows 10 u 11",
    "Móvil": "Android 8 o posterior, ARM64",
-   "Importación": "Takeout y selector de Google"
+   "Importación": "Google Fotos y Takeout"
   },
   "openLabel": "Descargar para Windows"
  },
