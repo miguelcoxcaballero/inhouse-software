@@ -38,7 +38,7 @@
     if (target.classList.contains('exit')) {
       event.preventDefault();
       target.closest('dialog')?.close();
-    } else if (target.matches('dialog') && (target !== viewer || event.target === viewer)) {
+    } else if (target.matches('dialog') && event.target === target) {
       const rect = target.getBoundingClientRect();
       if (target === viewer || event.clientX < rect.left || event.clientX > rect.right ||
           event.clientY < rect.top || event.clientY > rect.bottom) target.close();
