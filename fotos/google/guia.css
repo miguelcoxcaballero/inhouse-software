@@ -10,8 +10,8 @@ article {
   scroll-margin-top: 94px;
 }
 #cuenta { --step: 2; }
-#copia { --step: 3; }
-#espera { --step: 4; }
+#copia, #navegador { --step: 3; }
+#espera, #descargas { --step: 4; }
 @supports selector(article:has(a)) {
   main:has(article:target) article:not(:target), main:not(:has(article:target)) article:not(:first-of-type) { display: none; }
 }
@@ -39,6 +39,8 @@ figure { grid-area: picture; align-self: center; background: #edf3fc; padding: c
 .frame img { display: block; width: 100%; height: auto; }
 .frame::after { content:''; position: absolute; inset: 27% 3.2% 53.4%; border-radius: 3% / 19%; border: 2px solid var(--blue); pointer-events: none; }
 #copia .frame::after { inset: 28.2% 63% 58.4% 4%; border-radius: 999px; }
+#navegador .frame::after { inset: 28.2% 61.5% 58.4% 4%; border-radius: 999px; }
+#descargas .frame::after { inset: 33.3% 70% 53.5% 4%; border-radius: 999px; }
 #espera .frame::after { display: none; }
 nav { grid-area: buttons; align-self: start; gap: 12px; }
 nav a { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; padding-inline: 22px; font-size: 17px; font-weight: 500; border-radius: 100px; }
@@ -90,4 +92,13 @@ nav .primary:hover { background: #0745a8; }
   p:not(.progress) { font-size: 16px; line-height: 1.37; }
   nav a { min-height: 44px; font-size: 16px; padding-inline: 14px; }
   figure { padding: 12px; }
+}
+
+#cuenta nav { gap: 4px; }
+#cuenta nav a { padding-inline: clamp(12px, 1.65vw, 21px); }
+#cuenta nav .primary { margin-left: 0; }
+@media (max-width: 370px) {
+  #cuenta nav a { padding-inline: 8px; }
+  #cuenta nav a:first-child { margin-left: -8px; }
+  #cuenta nav .primary { padding-inline: 16px; }
 }

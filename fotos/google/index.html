@@ -39,18 +39,58 @@
       <div class="copy">
         <p class="progress">Google Fotos <span>2 de 4</span></p>
         <h2 tabindex="-1" id="paso-2">Conecta con Google</h2>
-        <p>Inicia sesión en <a href="https://www.google.com/drive/download/" target="_blank" rel="noreferrer">Drive para ordenadores</a> con la cuenta de Google Fotos.</p>
+        <p>Pulsa <b>Conectar con Google</b>. Si ya usas Google Drive en el PC, Fotos puede importar la copia automáticamente.</p>
         <details>
           <summary>¿No aparece tu unidad?</summary>
-          <p>Pulsa <b>Elegir Mi unidad</b> y selecciona la carpeta <b>Mi unidad</b> de esa cuenta.</p>
+          <p>Inicia sesión en <a href="https://www.google.com/drive/download/" target="_blank" rel="noreferrer">Drive para ordenadores</a> con la cuenta de Google Fotos. En Inhouse, pulsa <b>Elegir Mi unidad</b>.</p>
         </details>
       </div>
       <figure>
         <a class="frame" href="biblioteca.png" aria-label="Ampliar captura de Toda la biblioteca">
-          <img src="biblioteca.png" width="560" height="398" alt="Pulsa Conectar con Google para recibir la copia en Drive.">
+          <img src="biblioteca.png" width="560" height="398" alt="Conectar con Google es la primera opción en Toda la biblioteca.">
         </a>
       </figure>
-      <nav aria-label="Paso 2 de 4"><a href="#biblioteca">Atrás</a><a class="primary" href="#copia">Siguiente</a></nav>
+      <nav aria-label="Paso 2 de 4">
+        <a href="#biblioteca" rel="prev">Atrás</a>
+        <a href="#copia">Con Drive</a>
+        <a class="primary" href="#navegador">Sin Drive</a>
+      </nav>
+    </article>
+    <article id="navegador" aria-labelledby="paso-web">
+      <div class="copy">
+        <p class="progress">Google Fotos <span>3 de 4</span></p>
+        <h2 tabindex="-1" id="paso-web">Pide tu copia</h2>
+        <p>Pulsa <b>Usar el navegador</b>. En Google Takeout, deja todos los álbumes seleccionados.</p>
+        <p>Elige el <b>enlace por correo</b> y el formato <b>ZIP</b>. Pulsa <b>Crear exportación</b>.</p>
+        <details>
+          <summary>¿Ya tienes la copia?</summary>
+          <p>En <b>Toda la biblioteca</b>, pulsa <b>Usar archivos ZIP</b> y elige todas las partes de la misma copia.</p>
+        </details>
+      </div>
+      <figure>
+        <a class="frame" href="navegador.png" aria-label="Ampliar captura de Conectar con Google">
+          <img src="navegador.png" width="560" height="398" alt="Pulsa Usar el navegador para abrir Google Takeout.">
+        </a>
+      </figure>
+      <nav aria-label="Paso 3 de 4"><a href="#cuenta">Atrás</a><a class="primary" href="#descargas">Siguiente</a></nav>
+    </article>
+    <article id="descargas" aria-labelledby="paso-zip">
+      <div class="copy">
+        <p class="progress">Google Fotos <span>4 de 4</span></p>
+        <h2 tabindex="-1" id="paso-zip">Guarda los ZIP</h2>
+        <p>Abre el correo de Google y guarda todos los ZIP en <b>Descargas</b> sin descomprimirlos.</p>
+        <p>Cuando el total coincida con el del correo, pulsa <b>Importar</b>.</p>
+        <details>
+          <summary>¿No aparecen los archivos?</summary>
+          <p>Pulsa <b>Elegir ZIP</b> y selecciona todas las partes. Si cerraste Fotos, vuelve a <b>Toda la biblioteca → Usar archivos ZIP</b>.</p>
+        </details>
+      </div>
+      <figure>
+        <a class="frame" href="confirmar.png" aria-label="Ampliar captura de la confirmación">
+          <img src="confirmar.png" width="560" height="398" alt="El botón Importar indica cuántos ZIP ha encontrado Fotos. Aquí hay tres.">
+        </a>
+      </figure>
+      <nav aria-label="Paso 4 de 4"><a href="#navegador">Atrás</a><a class="primary" href="../">Terminar</a></nav>
     </article>
     <article id="copia" aria-labelledby="paso-3">
       <div class="copy">
@@ -60,7 +100,7 @@
         <p>Elige <b>Añadir a Drive</b> y <b>ZIP</b>. Pulsa <b>Crear exportación</b>.</p>
         <details>
           <summary>¿Te falta espacio en Drive?</summary>
-          <p>Pide el enlace por correo y guarda todos los ZIP en Descargas. En Fotos, cancela la espera y elige <b>Usar archivos ZIP → Buscar en Descargas</b>.</p>
+          <p>En Fotos, cancela la espera y elige <a href="#navegador">Usar el navegador</a> para recibir el enlace por correo.</p>
         </details>
       </div>
       <figure>

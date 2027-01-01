@@ -8,11 +8,16 @@
   window.addEventListener('hashchange', focusHeading);
   document.addEventListener('keydown', event => {
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.defaultPrevented) return;
-    const move = event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0;
-    const next = steps[steps.indexOf(current()) + move];
-    if (move && next) {
+    if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+    const step = current();
+    // Follow this route, even when the next article in the file belongs
+    // to the other import method. Never leave the guide on an arrow key.
+    const link = step.querySelector(event.key === 'ArrowLeft'
+      ? 'nav a:not(.primary):first-child[href^="#"]'
+      : 'nav a.primary[href^="#"]');
+    if (link) {
       event.preventDefault();
-      location.hash = next.id;
+      location.hash = link.hash;
     }
   });
 })();
