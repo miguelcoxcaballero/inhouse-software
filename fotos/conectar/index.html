@@ -97,11 +97,7 @@
         <p class="progress">Conectar móvil <span>4 de 4</span></p>
         <h2 tabindex="-1" id="paso-numero">Compara el número</h2>
         <p>Si coincide, toca <b>Sí, conectar</b> en el móvil y <b>Sí, autorizar móvil</b> en el PC.</p>
-        <details>
-          <summary>Elegir qué álbumes copiar</summary>
-          <p>Con Wi-Fi, toca la nube y luego <b>Álbumes</b>. Elige cuáles guardar. Vuelve y activa <b>Copia de seguridad</b>.</p>
-          <p>¿Falta alguno? Revisa el permiso de <b>Fotos y vídeos</b> en Android.</p>
-        </details>
+        <p><a class="hint" href="#nube">Elegir qué álbumes copiar</a></p>
         <details>
           <summary>No coincide</summary>
           <p>Cancela la solicitud en el PC. Pide otro QR y comprueba el nuevo número en ambos dispositivos.</p>
@@ -113,6 +109,66 @@
         </a>
       </figure>
       <nav aria-label="Paso 4 de 4"><a href="#biblioteca">Atrás</a><a class="primary" href="../">Terminar</a></nav>
+    </article>
+    <article id="nube" aria-labelledby="paso-nube">
+      <div class="copy">
+        <p class="progress">Copiar al PC <span>1 de 4</span></p>
+        <h2 tabindex="-1" id="paso-nube">Toca la nube</h2>
+        <p>Conéctate al Wi-Fi. En <b>Fotos</b>, toca la nube y luego <b>Álbumes</b>.</p>
+      </div>
+      <figure class="phone">
+        <a class="frame" href="nube.webp" aria-label="Ampliar la galería de Android">
+          <img loading="lazy" src="nube.webp" width="1080" height="2280" alt="La nube está arriba a la derecha, junto al círculo de tu cuenta.">
+        </a>
+      </figure>
+      <nav aria-label="Copiar al PC, paso 1 de 4"><a href="#numero">Atrás</a><a class="primary" href="#albumes">Siguiente</a></nav>
+    </article>
+    <article id="albumes" aria-labelledby="paso-albumes">
+      <div class="copy">
+        <p class="progress">Copiar al PC <span>2 de 4</span></p>
+        <h2 tabindex="-1" id="paso-albumes">Elige tus álbumes</h2>
+        <p>Marca los que quieras copiar, como <b>Verano</b>. Vuelve con la flecha.</p>
+        <details>
+          <summary>Me faltan álbumes</summary>
+          <p>En los ajustes de Android, abre <b>Aplicaciones → Inhouse Photos → Permisos → Fotos y vídeos</b>. Revisa a qué fotos tiene acceso.</p>
+        </details>
+      </div>
+      <figure class="phone">
+        <a class="frame" href="albumes.webp" aria-label="Ampliar la selección de álbumes">
+          <img loading="lazy" src="albumes.webp" width="1080" height="2280" alt="Verano está marcado en azul. Personal queda sin marcar.">
+        </a>
+      </figure>
+      <nav aria-label="Copiar al PC, paso 2 de 4"><a href="#nube">Atrás</a><a class="primary" href="#activar">Siguiente</a></nav>
+    </article>
+    <article id="activar" aria-labelledby="paso-activar">
+      <div class="copy">
+        <p class="progress">Copiar al PC <span>3 de 4</span></p>
+        <h2 tabindex="-1" id="paso-activar">Activa la copia</h2>
+        <p>Activa <b>Copia de seguridad</b>. Deja el PC encendido mientras se guardan las fotos.</p>
+        <details>
+          <summary>Veo «Esperando para subir»</summary>
+          <p>Comprueba la conexión al PC y a la red Wi-Fi. Vuelve a abrir Fotos en el móvil.</p>
+        </details>
+      </div>
+      <figure class="phone">
+        <a class="frame" href="activar.webp" aria-label="Ampliar el interruptor de la copia">
+          <img loading="lazy" src="activar.webp" width="1080" height="2280" alt="El interruptor gris junto a Copia de seguridad está desactivado.">
+        </a>
+      </figure>
+      <nav aria-label="Copiar al PC, paso 3 de 4"><a href="#albumes">Atrás</a><a class="primary" href="#al-dia">Siguiente</a></nav>
+    </article>
+    <article id="al-dia" aria-labelledby="paso-al-dia">
+      <div class="copy">
+        <p class="progress">Copiar al PC <span>4 de 4</span></p>
+        <h2 tabindex="-1" id="paso-al-dia">Copia al día</h2>
+        <p>Cuando veas <b>Pendientes 0</b>, pulsa <b>Abrir Fotos</b> en el PC.</p>
+      </div>
+      <figure class="phone">
+        <a class="frame" href="al-dia.webp" aria-label="Ampliar el estado de la copia">
+          <img loading="lazy" src="al-dia.webp" width="1080" height="2280" alt="La copia de Verano ha terminado. Hay dos fotos guardadas y ninguna pendiente.">
+        </a>
+      </figure>
+      <nav aria-label="Copiar al PC, paso 4 de 4"><a href="#activar">Atrás</a><a class="primary" href="../">Terminar</a></nav>
     </article>
   </main>
 </body>
