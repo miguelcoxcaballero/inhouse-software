@@ -1,0 +1,50 @@
+#escanear { --step: 2; }
+#biblioteca { --step: 3; }
+#numero { --step: 4; }
+.frame::after { display: none; }
+.phone {
+  display: grid;
+  place-items: center;
+  padding: clamp(20px, 3.2vh, 32px);
+}
+.phone .frame {
+  width: min(261px, 32vh);
+  border-radius: 24px;
+  box-shadow: 0 12px 25px -8px #2c436e35, 0 1px 3px #1e416d14;
+}
+details + details { margin-top: 0; }
+@media (max-width: 900px) {
+  .phone { padding: clamp(12px, 2.4vh, 24px); }
+  .phone .frame { width: min(228px, 22svh); border-radius: 18px; }
+}
+@media (max-width: 540px) {
+  .phone .frame { width: min(198px, 22svh); }
+  #numero .phone .frame { width: min(180px, 19svh); }
+  nav a { padding-inline: 14px; }
+  nav .primary { padding-inline: 22px; }
+}
+@media (max-width: 380px) and (max-height: 690px) {
+  #red .frame { aspect-ratio: 2.4; }
+  .phone .frame { width: min(146px, 18svh); }
+  #numero .phone .frame { width: min(146px, 16svh); }
+  h2 { font-size: 30px; }
+  .phone { padding-block: 10px; }
+  .phone .frame { border-radius: 12px; }
+}
+@media (min-width: 560px) and (max-width: 900px) and (max-height: 520px) {
+  .phone .frame { width: max(115px, 33svh); border-radius: 14px; }
+}
+
+@media (min-width: 560px) and (max-width: 900px) and (max-height: 385px) {
+  main { padding-block: 4px; }
+  article {
+    grid: 'copy picture' 1fr 'copy buttons' auto / minmax(250px, 1.15fr) minmax(0, 1fr);
+    gap: 8px 18px;
+  }
+  .copy { align-self: center; }
+  h2 { font-size: 25px; }
+  .phone .frame { width: min(92px, 28svh); }
+  .phone { padding: 8px; }
+  nav { gap: 0; }
+  nav .primary { padding-inline: 16px; }
+}
